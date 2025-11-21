@@ -1,16 +1,70 @@
-# React + Vite
+# 📋 Roadmap + To Do – Dashboard de Finanzas Personales
+---
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📆 Semana 1 – Setup y Base
+- [ ✅ ] Crear proyecto con **Vite + React**  
+- [ ✅ ] Configurar **Tailwind CSS**  
+- [ ] Definir estructura de carpetas (`components`, `pages`, `store`, `services`, `utils`, `styles`)  
+- [ ] Crear layout inicial: Header, dos columnas (entrada de datos / visualización), Footer  
+- [ ] Definir modelos de datos: Ingreso, Gasto, Presupuesto, Configuración  
+- [ ] Configurar estado global (Context API / Zustand / Redux)  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📆 Semana 2 – CRUD de Transacciones
+- [ ] Crear formulario de **ingresos** (monto, fecha)  
+- [ ] Crear formulario de **gastos** (monto, fecha, categoría, notas)  
+- [ ] Implementar lista de transacciones con opciones de **editar/eliminar**  
+- [ ] Validaciones básicas en formularios (monto > 0, fecha válida)  
+- [ ] Persistencia inicial con **localStorage**  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📆 Semana 3 – Filtros y Cálculos
+- [ ] Implementar filtro por **rango de fechas**  
+- [ ] Implementar filtro por **categoría**  
+- [ ] Calcular **balance actual** (ingresos – gastos)  
+- [ ] Calcular **gasto promedio diario**  
+- [ ] Calcular **ahorro mensual**  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📆 Semana 4 – Visualización
+- [ ] Gráfico **circular**: distribución de gastos por categoría  
+- [ ] Gráfico **de línea**: evolución mensual de ingresos vs gastos  
+- [ ] Tarjetas con **indicadores clave (KPIs)**  
+
+---
+
+## 📆 Semana 5 – Presupuestos y Alertas
+- [ ] CRUD de **presupuestos por categoría**  
+- [ ] Barra de progreso mostrando porcentaje consumido  
+- [ ] Alertas visuales al superar el límite  
+
+---
+
+## 📆 Semana 6 – Configuraciones y Exportación
+- [ ] Selector de **moneda** (ARS, USD, EUR)  
+- [ ] Implementar **tema claro/oscuro**  
+- [ ] Exportar datos a **CSV/Excel**  
+
+---
+
+## 📆 Semana 7 – Extras (Opcional)
+- [ ] Integrar **API externa** (ej. cotización de monedas)  
+- [ ] Autenticación con **Firebase/Auth** (login, registro)  
+- [ ] Optimización: memoización, lazy loading de gráficos, split de código  
+
+---
+
+## ✅ Criterios de Avance
+- Formularios con validaciones y feedback claro  
+- CRUD reflejado en tiempo real y persistido  
+- Filtros y cálculos correctos  
+- Gráficos actualizados y consistentes  
+- Alertas visibles al superar presupuestos  
+- Configuraciones persistentes y exportación funcional  
+
+---
+
+✨ Con este roadmap + to do tendrás una guía clara para avanzar semana a semana y construir un proyecto sólido para tu portfolio.
